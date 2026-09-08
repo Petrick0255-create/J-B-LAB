@@ -56,7 +56,8 @@ const portfolioData = [
     title: "JOY",
     description: "Things made for the simple pleasure of making.",
     items: [
-      { name: "BAKING", url: "" },
+      { name: "SKETCH", url: "https://petrick0255-create.github.io/sketch-maker/" },
+      { name: "BAKE", url: "" },
       { name: "KNITTING", url: "" },
       { name: "RUNNING", url: "" }
     ]
