@@ -66,7 +66,7 @@ const portfolioData = [
     title: "STUDY",
     description: "Notes, tools and experiments for continuous learning.",
     items: [
-      { name: "IDEA", url: "https://memo-e7b14.web.app/?final=1" }
+      { name: "IDEA", url: "https://memo-e7b14.web.app/?final=1" },
       { name: "PHYSICS", url: "https://petrick0255-create.github.io/study-note-physics/" },
       { name: "MATH", url: "" },
       { name: "COMPUTING", url: "" },
