@@ -51,7 +51,7 @@ const portfolioData = [
         url: "https://science-lab1.parkjunbum0255.workers.dev/"
       }
       {
-        name: "Who is NEXT?",
+        name: "Who is NEXT",
         url: "https://education-pm-studio.vercel.app/"
       }
     ]
