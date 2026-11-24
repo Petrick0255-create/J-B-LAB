@@ -50,6 +50,10 @@ const portfolioData = [
         name: "BBH company",
         url: "https://science-lab1.parkjunbum0255.workers.dev/"
       }
+      {
+        name: "Who is NEXT?",
+        url: "https://education-pm-studio.vercel.app/"
+      }
     ]
   },
   {
